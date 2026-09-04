@@ -1,0 +1,21 @@
+{user_generator}
+
+[Worse code (score: {worse_obj:.4f})]
+{worse_code}
+
+[Better code (score: {better_obj:.4f})]
+{better_code}
+
+[Reflection]
+{reflection}
+
+[Improved code]
+Write an improved `cuddFunc()`. 
+
+Before outputting, verify each item:
+[ ] cuddSwapInPlace(table, x, y): x and y are LEVELS, x == y-1 (not indices, not reversed)
+[ ] cuddDeallocMove(table, m): TWO arguments, called once per node inside a loop
+[ ] cuddTestInteract(table, x, y): x and y are VARIABLE INDICES, not levels
+[ ] No redefinition of Move, IndexKey, ddMin, ddMax, ALLOC, FREE
+[ ] No call to Cudd_ReduceHeap() inside cuddFunc()
+Output a complete C source file only, enclosed in a C code block: ```c ... ```.

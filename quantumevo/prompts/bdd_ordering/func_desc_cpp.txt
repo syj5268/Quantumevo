@@ -1,0 +1,18 @@
+Implement `cuddFunc()` for CUDD BDD reordering.
+Primary goal: reduce native BDD size and Quantum Cost
+If output hooks are present, you may also consult `CURRENT_SIZE(table)`, but native BDD heap size is a valid primary objective.
+
+Requirements:
+- Return `1` on success and `0` on failure.
+- On OOM, set `table->errorCode = CUDD_MEMORY_OUT` and return `0`.
+- On return, the live order must equal the best order found.
+- Respect the active level range `[lower, upper]`.
+- Free owned arrays with `FREE` and owned move lists with `cuddDeallocMove`.
+
+Key CUDD contracts:
+- `cuddSwapInPlace(table, x, x + 1)` takes LEVELS, not variable indices. Pass the lower adjacent level first; `cuddSwapInPlace(table, curLevel, curLevel - 1)` is wrong.
+- Keep `Cudd_SetFuncOutputs(...)` and `Cudd_ClearFuncOutputs(...)` exactly named.
+- `ddUndoMoves(moves)` returns an inverse history; free the original move list after calling it, and free the full list, not just the head node.
+- For plain sifting, compose the rollback list as `down + inv` before `ddSiftingBackward(...)`.
+- `ddSiftingBackward(...)` does not free the move list for you.
+- For annealing-style code, keep an explicit best-order snapshot and restore the best order before returning.

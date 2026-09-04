@@ -1,0 +1,12 @@
+.model ex2_151_in1_m2
+.inputs x0 x1 x2 x3 x4
+.outputs f0
+.names x0 x1 x2 x3 x4 f0
+0-1-1 1
+11011 1
+01001 1
+10001 1
+0-0-0 1
+11100 1
+10110 1
+.end

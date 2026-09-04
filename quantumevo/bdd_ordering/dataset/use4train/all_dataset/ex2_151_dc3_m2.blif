@@ -1,0 +1,12 @@
+.model ex2_151_dc3_m2
+.inputs x0 x1 x2 x3 x4
+.outputs f0
+.names x0 x1 x2 x3 x4 f0
+0---1 1
+1-111 1
+011-1 1
+10101 1
+0-1-0 1
+11000 1
+10010 1
+.end

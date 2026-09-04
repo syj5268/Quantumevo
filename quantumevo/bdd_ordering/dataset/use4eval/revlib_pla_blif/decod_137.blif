@@ -1,0 +1,36 @@
+.model decod_137
+.inputs x0 x1 x2 x3 x4
+.outputs f0 f1 f2 f3 f4 f5 f6 f7 f8 f9 f10 f11 f12 f13 f14 f15
+.names x0 x1 x2 x3 x4 f0
+11111 1
+.names x0 x1 x2 x3 x4 f1
+11101 1
+.names x0 x1 x2 x3 x4 f2
+11011 1
+.names x0 x1 x2 x3 x4 f3
+11001 1
+.names x0 x1 x2 x3 x4 f4
+10111 1
+.names x0 x1 x2 x3 x4 f5
+10101 1
+.names x0 x1 x2 x3 x4 f6
+10011 1
+.names x0 x1 x2 x3 x4 f7
+10001 1
+.names x0 x1 x2 x3 x4 f8
+01111 1
+.names x0 x1 x2 x3 x4 f9
+01101 1
+.names x0 x1 x2 x3 x4 f10
+01011 1
+.names x0 x1 x2 x3 x4 f11
+01001 1
+.names x0 x1 x2 x3 x4 f12
+00111 1
+.names x0 x1 x2 x3 x4 f13
+00101 1
+.names x0 x1 x2 x3 x4 f14
+00011 1
+.names x0 x1 x2 x3 x4 f15
+00001 1
+.end

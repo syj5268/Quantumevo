@@ -1,0 +1,8 @@
+.model 4gt12_24_dc1_m2
+.inputs b c d e
+.outputs f
+.names b c d e f
+1101 1
+1110 1
+111- 1
+.end

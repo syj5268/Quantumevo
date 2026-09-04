@@ -1,0 +1,12 @@
+.model decod24-enable_32_dc3_m1
+.inputs a b E
+.outputs e0 e1 e2 e3
+.names a b E e0
+-01 1
+.names a b E e1
+011 1
+.names a b E e2
+1-1 1
+.names a b E e3
+1-1 1
+.end

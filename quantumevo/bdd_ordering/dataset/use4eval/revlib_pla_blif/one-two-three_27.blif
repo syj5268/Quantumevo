@@ -1,0 +1,14 @@
+.model one-two-three_27
+.inputs a b c
+.outputs d e f
+.names a b c d
+001 1
+010 1
+100 1
+.names a b c e
+011 1
+101 1
+110 1
+.names a b c f
+111 1
+.end

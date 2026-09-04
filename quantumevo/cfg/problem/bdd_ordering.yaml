@@ -1,0 +1,16 @@
+problem_name: bdd_ordering
+problem_type: constructive
+obj_type: min
+problem_size: 100 # 200
+val_problem_size: 50 # 100
+func_name: cuddFunc
+description: "Optimize variable ordering for BDD construction using a C implementation of the evolved heuristic."
+# eval_mode: cpp uses eval.py (build + hdbs --reordering 22)
+eval_mode: cpp
+
+# BDD-specific settings
+bdd_metric: quantum_cost # quantum_cost, bdd_nodes
+bdd_num_workers: -1
+bdd_dataset: use4train
+
+num_seeds: 3  # seeds per evaluation (best-of-N)

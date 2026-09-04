@@ -1,0 +1,35 @@
+# Benchmark "sf_232" written by ABC on Tue Feb 10 18:40:15 2026
+.model sf_232_oc1_m3
+.inputs a b c d
+.outputs f
+.names b c n6
+11 1
+.names b d n7
+01 1
+.names n6 n7 n8
+00 1
+.names a n8 n9
+10 1
+.names c d n10
+11 1
+.names c d n11
+00 1
+.names n10 n11 n12
+00 1
+.names b n12 n13
+10 1
+.names c d n14
+01 0
+.names c d n15
+10 1
+.names n14 n15 n16
+00 1
+.names b n16 n17
+00 1
+.names n13 n17 n18
+00 1
+.names a n18 n19
+00 1
+.names n9 n19 f
+00 0
+.end

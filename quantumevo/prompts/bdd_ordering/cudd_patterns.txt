@@ -1,0 +1,77 @@
+== Safe usage patterns ==
+
+--- OOM handling ---
+
+If ALLOC fails:
+    table->errorCode = CUDD_MEMORY_OUT;
+    return 0;
+
+If a move helper returns (Move *)CUDD_OUT_OF_MEM:
+    do NOT iterate or free it as a list — it is a sentinel, not a pointer.
+
+--- Freeing a move list ---
+
+    Move *m = list;
+    while (m != NULL && m != (Move *)CUDD_OUT_OF_MEM) {
+        Move *next = m->next;
+        cuddDeallocMove(table, m);
+        m = next;
+    }
+
+--- Skipping bound variables ---
+
+Before sifting a variable at level lvl, check:
+    if (table->subtables[lvl].bindVar) continue;
+
+--- Plain sift one variable (swap-only) ---
+
+    int initSize = (int)(table->keys - table->isolated);
+    Move *up   = ddSiftingUp(table, lvl, lower);
+    if (up == (Move *)CUDD_OUT_OF_MEM) goto oom;
+    Move *inv  = ddUndoMoves(table, up);   /* restores original position */
+    /* free up */
+    Move *m = up; while (m && m != (Move *)CUDD_OUT_OF_MEM) { Move *n=m->next; cuddDeallocMove(table,m); m=n; }
+    if (inv == (Move *)CUDD_OUT_OF_MEM) goto oom;
+    Move *down = ddSiftingDown(table, lvl, upper);
+    if (down == (Move *)CUDD_OUT_OF_MEM) { /* free inv */ goto oom; }
+    /* Chain: down->tail->next = inv to form the full history for backward */
+    Move *tail = down;
+    while (tail->next) tail = tail->next;
+    tail->next = inv;
+    if (!ddSiftingBackward(table, initSize, down)) goto oom;
+    /* free down (which now includes inv) */
+    m = down; while (m && m != (Move *)CUDD_OUT_OF_MEM) { Move *n=m->next; cuddDeallocMove(table,m); m=n; }
+
+--- Order snapshot and restore (for annealing or multi-start) ---
+
+Snapshot current order in [lower, upper]:
+    int nvars = upper - lower + 1;
+    int *bestOrder = ALLOC(int, nvars);
+    if (!bestOrder) { table->errorCode = CUDD_MEMORY_OUT; return 0; }
+    for (int i = 0; i < nvars; i++)
+        bestOrder[i] = table->invperm[lower + i];
+    int bestSize = (int)(table->keys - table->isolated);
+
+Update snapshot only when improved:
+    int curSize = (int)(table->keys - table->isolated);
+    if (curSize < bestSize) {
+        bestSize = curSize;
+        for (int i = 0; i < nvars; i++)
+            bestOrder[i] = table->invperm[lower + i];
+    }
+
+Restore best order before returning:
+    for (int i = 0; i <= upper - lower; i++) {
+        int var = bestOrder[i];
+        int cur = table->perm[var];
+        int tgt = lower + i;
+        while (cur > tgt) { cuddSwapInPlace(table, cur-1, cur); cur--; }
+        while (cur < tgt) { cuddSwapInPlace(table, cur, cur+1); cur++; }
+    }
+    FREE(bestOrder);
+
+--- Budget and termination checks inside loops ---
+
+    if (table->ddTotalNumberSwapping >= table->siftMaxSwap) break;
+    if (table->timeLimit && util_cpu_time() - table->startTime > table->timeLimit) break;
+    if (table->terminationCallback && table->terminationCallback(table->tcbArg)) break;

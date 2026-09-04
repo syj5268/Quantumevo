@@ -1,0 +1,7 @@
+_target_: utils.llm_client.gpt_oss.LocalClient
+
+model: openai/gpt-oss-120b
+reasoning_effort: medium # 'low', 'medium', 'high' -> error...
+max_parallel_requests: 6
+api_key: ${oc.env:GPT_OSS_API_KEY,null}
+base_url: null # Enter your OpenAI-compatible API URL here

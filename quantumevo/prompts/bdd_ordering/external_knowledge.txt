@@ -1,0 +1,15 @@
+`cuddFunc()` should behave like a native CUDD reorderer.
+
+Common mistakes:
+- Passing a variable index where a level is required, especially in `cuddSwapInPlace()`.
+- Passing adjacent levels in reverse order. Use `cuddSwapInPlace(table, curLevel - 1, curLevel)`, not `cuddSwapInPlace(table, curLevel, curLevel - 1)`.
+- Calling `Cudd_ReduceHeap()` or another nested top-level reorderer inside `cuddFunc()`.
+- Returning without restoring the best order found.
+- Mishandling move ownership: freeing `(Move *)CUDD_OUT_OF_MEM`, freeing only the head after `ddUndoMoves(...)`, or double-freeing move lists.
+- Building the wrong rollback order for plain sifting; use `down + inv`, not `inv + down`.
+
+Do not:
+- Swap outside `[lower, upper]`.
+- Manually increment `table->ddTotalNumberSwapping`.
+- Redefine `Move`, `IndexKey`, `ddMin`, `ddMax`, `cuddDynamicAllocNode`, or `cuddDeallocMove`.
+- Use headers other than `util.h`, `cuddInt.h`, `math.h`, and `string.h`.

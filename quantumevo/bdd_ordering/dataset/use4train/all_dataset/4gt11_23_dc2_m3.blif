@@ -1,0 +1,9 @@
+.model 4gt11_23_dc2_m3
+.inputs b c d e
+.outputs f
+.names b c d e f
+1100 1
+11-1 1
+1110 1
+11-1 1
+.end

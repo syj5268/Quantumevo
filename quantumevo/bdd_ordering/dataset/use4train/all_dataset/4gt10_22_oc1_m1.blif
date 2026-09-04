@@ -1,0 +1,10 @@
+.model 4gt10_22_oc1_m1
+.inputs b c d e
+.outputs f
+.names b c d e f
+1011 0
+1100 0
+1101 0
+1110 0
+1111 0
+.end

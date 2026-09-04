@@ -1,0 +1,9 @@
+.model 4gt11_23
+.inputs b c d e
+.outputs f
+.names b c d e f
+1100 1
+1101 1
+1110 1
+1111 1
+.end

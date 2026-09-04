@@ -1,0 +1,63 @@
+== CUDD structs, fields, and macros ==
+
+--- Move struct (cuddInt.h) ---
+
+typedef struct Move {
+    DdHalfWord x;       /* source level */
+    DdHalfWord y;       /* destination level */
+    unsigned int flags; /* move type */
+    int size;           /* DD node count after this move */
+    struct Move *next;  /* next move; head of list = most recent move */
+} Move;
+
+Do NOT redefine Move or typedef it — it is already in cuddInt.h.
+
+--- IndexKey struct (cuddInt.h) ---
+
+typedef struct IndexKey {
+    int index;  /* variable index */
+    int keys;   /* subtable node count (pressure) */
+} IndexKey;
+
+Do NOT redefine IndexKey — it is already in cuddInt.h.
+
+--- DdManager fields useful for reordering ---
+
+table->size                     /* number of BDD variables */
+table->perm[var_index]          /* level of variable var_index */
+table->invperm[level]           /* variable index at this level */
+table->keys                     /* total live nodes in the manager */
+table->isolated                 /* count of isolated projection functions */
+table->subtables[level].keys    /* live nodes in subtable at level */
+table->subtables[level].bindVar /* 1 if this variable is fixed (skip it) */
+table->siftMaxVar               /* max variables to sift per call */
+table->siftMaxSwap              /* swap budget limit */
+table->ddTotalNumberSwapping    /* swaps used so far (read-only in heuristic) */
+table->startTime                /* reordering start time (ms) */
+table->timeLimit                /* CPU time limit (ms); 0 = unlimited */
+table->terminationCallback      /* callback to check for early stop */
+table->tcbArg                   /* argument passed to terminationCallback */
+table->maxGrowth                /* max allowed node-count growth factor */
+table->errorCode                /* set to CUDD_MEMORY_OUT on OOM */
+
+Current live node count (excluding isolated): table->keys - table->isolated
+
+--- Macros ---
+
+ALLOC(type, count)              /* malloc((count) * sizeof(type)) */
+FREE(ptr)                       /* free(ptr) */
+
+cuddDeallocMove(DdManager *unique, Move *node)   /* MACRO — not a function */
+  - Recycles one Move node back to the free list.
+  - Takes TWO arguments: the manager and the node.
+  - WRONG: cuddDeallocMove(table, moves);         /* only frees head */
+  - RIGHT: call once per node inside a loop (see cudd_patterns.txt)
+
+ddMin(x, y)                     /* min of two integers — macro, do NOT redefine */
+ddMax(x, y)                     /* max of two integers — macro, do NOT redefine */
+
+--- What NOT to redefine ---
+
+Move, IndexKey, ddMin, ddMax, ALLOC, FREE, cuddDeallocMove are already defined.
+Redefining any of them causes compile errors ("conflicting types" or macro expansion errors).
+Do NOT define CUDD_INFINITY or DD_MAXLEVEL — they do not exist in this build.

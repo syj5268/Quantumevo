@@ -1,0 +1,36 @@
+.model decod_137_in5_m5
+.inputs x0 x1 x2 x3 x4
+.outputs f0 f1 f2 f3 f4 f5 f6 f7 f8 f9 f10 f11 f12 f13 f14 f15
+.names x0 x1 x2 x3 x4 f0
+00000 1
+.names x0 x1 x2 x3 x4 f1
+00010 1
+.names x0 x1 x2 x3 x4 f2
+00100 1
+.names x0 x1 x2 x3 x4 f3
+00110 1
+.names x0 x1 x2 x3 x4 f4
+01000 1
+.names x0 x1 x2 x3 x4 f5
+01010 1
+.names x0 x1 x2 x3 x4 f6
+01100 1
+.names x0 x1 x2 x3 x4 f7
+01110 1
+.names x0 x1 x2 x3 x4 f8
+10000 1
+.names x0 x1 x2 x3 x4 f9
+10010 1
+.names x0 x1 x2 x3 x4 f10
+10100 1
+.names x0 x1 x2 x3 x4 f11
+10110 1
+.names x0 x1 x2 x3 x4 f12
+11000 1
+.names x0 x1 x2 x3 x4 f13
+11010 1
+.names x0 x1 x2 x3 x4 f14
+11100 1
+.names x0 x1 x2 x3 x4 f15
+11110 1
+.end

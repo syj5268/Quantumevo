@@ -1,0 +1,18 @@
+[submodule "lib/kitty"]
+	path = lib/kitty
+	url = https://github.com/msoeken/kitty
+[submodule "lib/fmt"]
+	path = lib/fmt
+	url = https://github.com/fmtlib/fmt.git
+[submodule "lib/minisat"]
+	path = lib/minisat
+	url = https://github.com/msoeken/minisat.git
+[submodule "lib/z3"]
+	path = lib/z3
+	url = https://github.com/msoeken/z3.git
+[submodule "lib/alice"]
+	path = lib/alice
+	url = https://github.com/msoeken/alice
+[submodule "lib/mockturtle"]
+    path = lib/mockturtle
+    url = https://github.com/lsils/mockturtle

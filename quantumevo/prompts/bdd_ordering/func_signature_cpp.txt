@@ -1,0 +1,1 @@
+int cuddFunc(DdManager *table, int lower, int upper)

@@ -1,0 +1,7 @@
+Below is your prior long-term reflection on designing heuristics for {problem_desc}
+{prior_reflection}
+
+Below are newly gained insights from comparing code pairs.
+{new_reflection}
+
+Synthesize the above into an updated reflection using at most 250 words.

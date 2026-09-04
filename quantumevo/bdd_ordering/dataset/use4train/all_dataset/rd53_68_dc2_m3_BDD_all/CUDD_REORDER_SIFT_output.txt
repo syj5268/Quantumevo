@@ -1,0 +1,20 @@
+BDD nodes:    20
+Shared nodes: 20
+Nodes per level: 4,7,7,4,1
+Variable order: 1,3,0,4,2
+Interaction pairs: 1-3,1-0,1-4,1-2,3-0,3-4,3-2,0-4,0-2,4-2
+Local swap delta: 1-3:0,3-0:0,0-4:2,4-2:0
+[i] run-time: 0.01 secs
+
+
+--- Synthesis Output ---
+
+BDD nodes:    20
+Shared nodes: 20
+[i] run-time: 0.01 secs
+Lines:        17
+Gates:        45
+T-count:      161
+Logic qubits: 17
+Transistor:   504
+QC (SK2013):  137

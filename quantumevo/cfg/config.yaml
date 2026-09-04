@@ -1,0 +1,37 @@
+defaults:
+  - _self_
+  - problem: bdd_ordering
+  - llm_client: gpt_oss 
+  # [Optional] set different clients for operators
+  - llm_client@llm_long_ref: null
+  - llm_client@llm_short_ref: null
+  - llm_client@llm_crossover: null
+  - llm_client@llm_mutation: null
+  - override hydra/output: local
+  - override hydra/job_logging: colorlog
+  - override hydra/hydra_logging: colorlog
+
+hydra:
+  job:
+    name: ${problem.problem_name}-${problem.problem_type}
+    chdir: True
+
+# The chosen algorithm
+algorithm: quantumevo
+
+# Main GA loop parameters
+max_fe: 200 # maximum number of function evaluations
+pop_size: 10 # population size for GA
+init_pop_size: 30 # initial population size for GA
+mutation_rate: 0.5 # mutation rate for GA
+timeout: 40 # timeout (seconds) per evaluation
+diversify_init_pop: True # whether to diversify the initial population
+
+# Weights & Biases (wandb) logging
+wandb:
+  enabled: false # set to True to enable wandb logging
+  project: quantumevo # wandb project name
+  entity: null # wandb entity (team name), set to null to use default
+  name: null # run name, set to null for auto-generated name
+  tags: [] # list of tags for the run
+  notes: null # optional notes for the run

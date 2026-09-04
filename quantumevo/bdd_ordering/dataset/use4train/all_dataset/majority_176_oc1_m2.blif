@@ -1,0 +1,10 @@
+.model majority_176_oc1_m2
+.inputs x0 x1 x2 x3 x4
+.outputs f0
+.names x0 x1 x2 x3 x4 f0
+---1- 0
+111-- 0
+11--1 0
+1-1-1 0
+-11-1 0
+.end

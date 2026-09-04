@@ -1,0 +1,7 @@
+.model 4gt13_25_dc5_m3
+.inputs b c d e
+.outputs f
+.names b c d e f
+111- 1
+-111 1
+.end

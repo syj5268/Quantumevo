@@ -1,0 +1,9 @@
+.model 4mod5_8
+.inputs a b c d
+.outputs e
+.names a b c d e
+0000 1
+0101 1
+1010 1
+1111 1
+.end

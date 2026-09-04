@@ -1,0 +1,12 @@
+Below are two {func_name} functions for {problem_desc}
+{func_desc}
+
+You are provided with two code versions below, where the second version performs better than the first one.
+
+[Worse code]
+{worse_code}
+
+[Better code]
+{better_code}
+
+Analyze the two versions. Think like an engineer doing a targeted code review: understand exactly what the better code does, then identify the most promising next structural change that would not simply recreate the better code.

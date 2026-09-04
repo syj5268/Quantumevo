@@ -1,0 +1,15 @@
+.model 4gt5_21_in1_m5
+.inputs b c d e
+.outputs f
+.names b c d e f
+0100 1
+0101 1
+1010 1
+1011 1
+1000 1
+1001 1
+1110 1
+1111 1
+1100 1
+1101 1
+.end

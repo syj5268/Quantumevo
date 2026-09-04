@@ -1,0 +1,8 @@
+.model 4gt12_24_oc1_m3
+.inputs b c d e
+.outputs f
+.names b c d e f
+1101 0
+1110 0
+1111 0
+.end

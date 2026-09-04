@@ -1,0 +1,15 @@
+.model con1_136
+.inputs x0 x1 x2 x3 x4 x5 x6
+.outputs f0 f1
+.names x0 x1 x2 x3 x4 x5 x6 f0
+-1--1-- 1
+1-11--- 1
+-001--- 1
+01---1- 1
+.names x0 x1 x2 x3 x4 x5 x6 f1
+-0--0-- 1
+1---0-- 1
+0-----0 1
+01--1-- 1
+10-0--- 1
+.end

@@ -1,0 +1,15 @@
+_target_: utils.llm_client.qwen.QwenClient
+
+model: qwen
+temperature: 1.0
+max_parallel_requests: 1
+max_tokens: 2048
+enable_thinking: true
+thinking_budget: 1024
+max_api_retries: 5
+retry_initial_delay: 2.0
+retry_max_delay: 30.0
+request_timeout: 180.0
+client_max_retries: 0
+api_key: ${oc.env:QWEN_API_KEY,null}
+base_url: null # Enter your OpenAI-compatible API URL here

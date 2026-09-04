@@ -1,0 +1,11 @@
+Best algorithm: CUDD_REORDER_GENETIC
+Smallest quantum cost: 275
+Smallest BDD size: 37
+Variable ordering: []
+
+All algorithm results:
+  CUDD_REORDER_SIFT: QC=280, BDD=39
+  CUDD_REORDER_SYMM_SIFT: QC=280, BDD=39
+  CUDD_REORDER_GROUP_SIFT: QC=280, BDD=39
+  CUDD_REORDER_ANNEALING: QC=285, BDD=37
+  CUDD_REORDER_GENETIC: QC=275, BDD=37

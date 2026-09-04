@@ -1,0 +1,52 @@
+== CUDD API: exact function signatures ==
+
+All movement functions operate on LEVEL indices (positions in current ordering).
+Use table->perm[var_index] to convert variable index → level.
+Use table->invperm[level] to convert level → variable index.
+cuddTestInteract is the only function that takes VARIABLE INDICES.
+
+--- Basic primitives ---
+
+int cuddSwapInPlace(DdManager *table, int x, int y)
+  - Swap two ADJACENT levels. x must equal y-1.
+  - Returns total node count on success; 0 on OOM.
+  - Side effect: increments table->ddTotalNumberSwapping.
+  - RIGHT: cuddSwapInPlace(table, curLevel - 1, curLevel)
+  - WRONG: cuddSwapInPlace(table, curLevel, curLevel - 1)
+
+
+--- High-level reordering passes (operate on full [lower, upper] interval) ---
+
+int cuddSifting(DdManager *table, int lower, int upper)
+
+--- Move-history sifting primitives (for custom reordering logic) ---
+
+Move *ddSiftingUp(DdManager *table, int y, int xLow)
+  - Sift variable at level y upward to xLow. Records each swap as a Move.
+  - Returns move list (head = most recent move); (Move *)CUDD_OUT_OF_MEM on OOM.
+
+Move *ddSiftingDown(DdManager *table, int x, int xHigh)
+  - Sift variable at level x downward to xHigh. Records each swap as a Move.
+  - Returns move list; (Move *)CUDD_OUT_OF_MEM on OOM.
+
+int ddSiftingBackward(DdManager *table, int size, Move *moves)
+  - Walk the move list and restore the minimum-size position found.
+  - `size`: initial size before sifting (baseline for comparison).
+  - Does NOT free the move list; caller must free it.
+  - Returns 1 on success; 0 on failure.
+
+Move *ddUndoMoves(DdManager *table, Move *moves)
+  - Reverse the entire move list, restoring original variable position.
+  - Returns the inverse move list; (Move *)CUDD_OUT_OF_MEM on OOM.
+  - Caller must free the original `moves` list AFTER this call.
+
+--- Interaction ---
+
+int cuddTestInteract(DdManager *table, int x, int y)
+  - Returns 1 if VARIABLE INDICES x and y interact; 0 otherwise.
+  - Takes VARIABLE INDICES, not levels.
+
+--- PRNG ---
+
+unsigned long Cudd_Random(DdManager *table)
+  - Internal PRNG for random perturbation or annealing acceptance.

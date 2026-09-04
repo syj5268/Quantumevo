@@ -1,0 +1,1398 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<!-- saved from url=(0105)https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000312000000000000000 -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>User's Manual</title>
+<meta name="description" content="User&#39;s Manual">
+<meta name="keywords" content="cuddIntro">
+<meta name="resource-type" content="document">
+<meta name="distribution" content="global">
+
+
+<meta name="Generator" content="LaTeX2HTML v2K.1beta">
+<meta http-equiv="Content-Style-Type" content="text/css">
+
+<link rel="STYLESHEET" href="./User&#39;s Manual_files/cuddIntro.css">
+
+<link rel="next" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node4.html">
+<link rel="previous" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node2.html">
+<link rel="up" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddIntro.html">
+<link rel="next" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node4.html">
+</head>
+
+<body>
+<!--Navigation Panel-->
+<a name="tex2html272" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node4.html">
+<img width="37" height="24" align="BOTTOM" border="0" alt="next" src="./User&#39;s Manual_files/next.png"></a> 
+<a name="tex2html268" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddIntro.html">
+<img width="26" height="24" align="BOTTOM" border="0" alt="up" src="./User&#39;s Manual_files/up.png"></a> 
+<a name="tex2html262" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node2.html">
+<img width="63" height="24" align="BOTTOM" border="0" alt="previous" src="./User&#39;s Manual_files/prev.png"></a>  
+<a name="tex2html270" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node8.html">
+<img width="43" height="24" align="BOTTOM" border="0" alt="index" src="./User&#39;s Manual_files/index.png"></a> 
+<br>
+<b> Next:</b> <a name="tex2html273" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node4.html">Programmer's Manual</a>
+<b> Up:</b> <a name="tex2html269" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddIntro.html">CUDD: CU Decision Diagram</a>
+<b> Previous:</b> <a name="tex2html263" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node2.html">How to Get CUDD</a>
+ &nbsp; <b>  <a name="tex2html271" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node8.html">Index</a></b> 
+<br>
+<br>
+<!--End of Navigation Panel-->
+<!--Table of Child-Links-->
+<a name="CHILD_LINKS"><strong>Subsections</strong></a>
+
+<ul>
+<li><a name="tex2html274" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00031000000000000000">Compiling and Linking</a>
+</li><li><a name="tex2html275" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00032000000000000000">Basic Data Structures</a>
+<ul>
+<li><a name="tex2html276" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00032100000000000000">Nodes</a>
+</li><li><a name="tex2html277" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00032200000000000000">The Manager</a>
+</li><li><a name="tex2html278" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00032300000000000000">Cache</a>
+</li></ul>
+<br>
+</li><li><a name="tex2html279" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00033000000000000000">Initializing and Shutting Down a DdManager</a>
+</li><li><a name="tex2html280" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00034000000000000000">Setting Parameters</a>
+</li><li><a name="tex2html281" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00035000000000000000">Constant Functions</a>
+<ul>
+<li><a name="tex2html282" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00035100000000000000">One, Logic Zero, and Arithmetic Zero</a>
+</li><li><a name="tex2html283" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00035200000000000000">Predefined Constants</a>
+</li><li><a name="tex2html284" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00035300000000000000">Background</a>
+</li><li><a name="tex2html285" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00035400000000000000">New Constants</a>
+</li></ul>
+<br>
+</li><li><a name="tex2html286" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00036000000000000000">Creating Variables</a>
+<ul>
+<li><a name="tex2html287" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00036100000000000000">New BDD and ADD Variables</a>
+</li><li><a name="tex2html288" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00036200000000000000">New ZDD Variables</a>
+</li></ul>
+<br>
+</li><li><a name="tex2html289" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00037000000000000000">Basic BDD Manipulation</a>
+</li><li><a name="tex2html290" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00038000000000000000">Basic ADD Manipulation</a>
+</li><li><a name="tex2html291" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION00039000000000000000">Basic ZDD Manipulation</a>
+</li><li><a name="tex2html292" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000310000000000000000">Converting ADDs to BDDs and Vice Versa</a>
+</li><li><a name="tex2html293" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000311000000000000000">Converting BDDs to ZDDs and Vice Versa</a>
+</li><li><a name="tex2html294" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000312000000000000000">Variable Reordering for BDDs and ADDs</a>
+</li><li><a name="tex2html295" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000313000000000000000">Grouping Variables</a>
+</li><li><a name="tex2html296" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000314000000000000000">Variable Reordering for ZDDs</a>
+</li><li><a name="tex2html297" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000315000000000000000">Keeping Consistent Variable Orders for BDDs and ZDDs</a>
+</li><li><a name="tex2html298" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000316000000000000000">Hooks</a>
+</li><li><a name="tex2html299" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000317000000000000000">The SIS/VIS Interface</a>
+<ul>
+<li><a name="tex2html300" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000317100000000000000">Using the CUDD Package in SIS</a>
+</li></ul>
+<br>
+</li><li><a name="tex2html301" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000318000000000000000">Writing Decision Diagrams to a File</a>
+</li><li><a name="tex2html302" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#SECTION000319000000000000000">Saving and Restoring BDDs</a>
+</li></ul>
+<!--End of Table of Child-Links-->
+<hr>
+
+<h1><a name="SECTION00030000000000000000"></a>
+<a name="sec:user"></a>
+<br>
+User's Manual
+</h1>
+
+<p>
+This section describes the use of the CUDD package as a black box.
+
+</p><p>
+
+</p><h2><a name="SECTION00031000000000000000"></a>
+<a name="sec:compileExt"></a><a name="78"></a>
+<br>
+Compiling and Linking
+</h2>
+
+<p>
+To build an application that uses the CUDD package, you should add
+</p><pre>#include "util.h"
+#include "cudd.h"
+</pre>
+<a name="81"></a>
+to your source files, and should link
+<code>libcudd.a</code><a name="82"></a>,
+<code>libmtr.a</code><a name="83"></a>,
+<code>libst.a</code><a name="84"></a>, and
+<code>libutil.a</code><a name="85"></a> to your executable. (All these
+libraries are part of the distribution.) Some
+platforms require specific compiler and linker flags.  Refer to the
+<tt>Makefile<a name="86"></a></tt> in the top level directory of the
+distribution.
+
+<p>
+Keep in mind that whatever flags affect the size of data
+structures--for instance the flags used to use 64-bit pointers where
+available--must be specified when compiling both CUDD and the files
+that include its header files.
+
+</p><p>
+
+</p><h2><a name="SECTION00032000000000000000"></a>
+<a name="sec:struct"></a>
+<br>
+Basic Data Structures
+</h2>
+
+<p>
+
+</p><h3><a name="SECTION00032100000000000000"></a>
+<a name="sec:nodes"></a>
+<br>
+Nodes
+</h3>
+
+<p>
+BDDs, ADDs, and ZDDs are made of DdNode's. A DdNode<a name="91"></a>
+(node<a name="92"></a> for short) is a structure with several fields. Those
+that are of interest to the application that uses the CUDD package as
+a black box are the variable index<a name="93"></a>, the
+reference<a name="94"></a> count, and the value. The
+remaining fields are pointers that connect nodes among themselves and
+that are used to implement the unique<a name="95"></a> table. (See
+Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:manager">3.2.2</a>.)
+
+</p><p>
+The <em>index</em> field holds the name of the variable that labels the
+node. The index of a variable is a permanent attribute that reflects
+the order<a name="98"></a> of creation.  Index 0 corresponds to
+the variable created first. On a machine with 32-bit pointers, the
+maximum number of variables is the largest value that can be stored in
+an unsigned short integer minus 1. The largest index is reserved for
+the constant<a name="99"></a> nodes. When 64-bit pointers are
+used, the maximum number of variables is the largest value that can be
+stored in an unsigned integer minus 1.
+
+</p><p>
+When variables are reordered to reduce the size of the decision
+diagrams, the variables may shift in the order, but they retain their
+indices. The package keeps track of the variable
+permutation<a name="100"></a> (and its inverse). The
+application is not affected by variable reordering<a name="101"></a>,
+except in the following cases.
+
+</p><ul>
+<li>If the application uses
+  generators<a name="103"></a> (<a name="tex2html3" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ForeachCube"><em>Cudd_ForeachCube</em></a>
+<a name="1423"></a> and <a name="tex2html4" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ForeachNode"><em>Cudd_ForeachNode</em></a>
+<a name="1425"></a>) and reordering is enabled, then it
+  must take care not to call any operation that may create new nodes
+  (and hence possibly trigger reordering). This is because the cubes
+  (i.e., paths) and nodes of a diagram change as a result of reordering.
+</li>
+<li>If the application uses <a name="tex2html5" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddConstrain"><em>    Cudd_bddConstrain</em></a><a name="1427"></a> and reordering
+
+takes place, then the property of <a name="tex2html6" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddConstrain"><em>Cudd_bddConstrain</em></a>
+of being an
+  image restrictor is lost.
+</li>
+</ul>
+
+<p>
+The CUDD package relies on garbage<a name="116"></a>
+collection to reclaim the memory used by diagrams that are no longer
+in use. The scheme employed for garbage collection is based on keeping
+a reference<a name="117"></a> count for each node.  The
+references that are counted are both the internal references
+(references from other nodes) and external references (typically
+references from the calling environment).  When an application creates
+a new BDD<a name="118"></a>, ADD<a name="119"></a>, or ZDD<a name="120"></a>,
+it must increase its reference count explicitly, through
+a call to <a name="tex2html7" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_Ref"><em>Cudd_Ref</em></a><a name="1429"></a>.  Similarly, when a
+diagram is no longer needed, the application must call <a name="tex2html8" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_RecursiveDeref"><em>  Cudd_RecursiveDeref</em></a><a name="1431"></a> (for BDDs
+and ADDs) or <a name="tex2html9" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_RecursiveDerefZdd"><em>  Cudd_RecursiveDerefZdd</em></a><a name="1433"></a>
+(for ZDDs) to ``recycle<a name="130"></a>" the nodes of the
+diagram.
+
+</p><p>
+Terminal<a name="131"></a> nodes carry a value. This is especially
+important for ADDs.  By default, the value is a double<a name="132"></a>.
+To change to something different (e.g., an integer), the
+package must be modified and recompiled.  Support for this process is
+currently very rudimentary.
+
+</p><p>
+
+</p><h3><a name="SECTION00032200000000000000"></a>
+<a name="134"></a><a name="sec:manager"></a>
+<br>
+The Manager
+</h3>
+
+<p>
+All nodes used in BDDs, ADDs, and ZDDs are kept in special
+hash<a name="136"></a> tables called the <em>  unique<a name="137"></a> tables</em>. Specifically, BDDs and ADDs
+share the same unique table, whereas ZDDs have their own table.  As
+the name implies, the main purpose of the unique table is to guarantee
+that each node is unique; that is, there is no other node labeled by
+the same variable and with the same children. This uniqueness property
+makes decision diagrams canonical<a name="138"></a>. The
+unique<a name="139"></a> tables and some auxiliary data structures
+make up the DdManager<a name="140"></a> (manager<a name="141"></a> for
+short).  Though the application that uses only the exported functions
+needs not be concerned with most details of the manager, it has to
+deal with the manager in the following sense. The application must
+initialize the manager by calling an appropriate function. (See
+Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:init">3.3</a>.) Subsequently, it must pass a pointer to the
+manager to all the functions that operate on decision diagrams.
+
+</p><p>
+With the exception of a few statistical counters<a name="143"></a>, there are no global<a name="144"></a> variables in
+the CUDD package. Therefore, it is quite possible to have multiple
+managers simultaneously active in the same application.<a name="tex2html10" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/footnode.html#foot145"><sup>1</sup></a> It is the pointers to
+the managers that tell the functions on what data they should operate.
+
+</p><p>
+
+</p><h3><a name="SECTION00032300000000000000"></a>
+<a name="147"></a><a name="sec:memoize"></a>
+<br>
+Cache
+</h3>
+
+<p>
+Efficient recursive manipulation of decision diagrams requires the use
+of a table to store computed results. This table<a name="149"></a>
+is called here the <em>cache<a name="150"></a></em> because it is
+effectively handled like a cache of variable but limited capacity. The
+CUDD package starts by default with a small cache, and increases its
+size until either no further benefit is achieved, or a limit size is
+reached. The user can influence this policy by choosing initial and
+limit values for the cache size.
+
+</p><p>
+Too small a cache will cause frequent overwriting of useful results.
+Too large a cache will cause overhead, because the whole cache is
+scanned every time garbage<a name="151"></a> collection takes
+place. The optimal parameters depend on the specific application. The
+default parameters work reasonably well for a large spectrum of
+applications.
+
+</p><p>
+The cache<a name="152"></a> of the CUDD package is used by most recursive
+functions of the package, and can be used by user-supplied functions
+as well. (See Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node4.html#sec:cache">4.4</a>.)
+
+</p><p>
+
+</p><h2><a name="SECTION00033000000000000000"></a>
+<a name="155"></a><a name="sec:init"></a>
+<br>
+Initializing and Shutting Down a DdManager
+</h2>
+
+<p>
+To use the functions in the CUDD package, one has first to initialize
+the package itself by calling <a name="tex2html11" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_Init"><em>  Cudd_Init</em></a><a name="1435"></a>.  This function takes four
+parameters:
+
+</p><ul>
+<li>numVars<a name="161"></a>: It is the initial number of variables
+  for BDDs and ADDs. If the total number of variables needed by the
+  application is known, then it is slightly more efficient to create a
+  manager with that number of variables. If the number is unknown, it
+  can be set to 0, or to any other lower bound on the number of
+  variables.  Requesting more variables than are actually needed is
+  not incorrect, but is not efficient.
+</li>
+<li>numVarsZ<a name="162"></a>: It is the initial number of variables
+  for ZDDs. See Sections&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:basicZDD">3.9</a> and&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:convertZ">3.11</a> for
+  a discussion of the value of this argument.
+</li>
+<li>numSlots<a name="165"></a>: Determines the initial size of each
+  subtable<a name="166"></a> of the unique<a name="167"></a> table.
+  There is a subtable for each variable. The size of each subtable is
+  dynamically adjusted to reflect the number of nodes.  It is normally
+  O.K. to use the default value for this parameter, which is
+  CUDD_UNIQUE_SLOTS<a name="168"></a>.
+</li>
+<li>cacheSize<a name="169"></a>: It is the initial size (number of
+  entries) of the cache<a name="170"></a>. Its default value is
+  CUDD_CACHE_SLOTS<a name="171"></a>.
+</li>
+<li>maxMemory<a name="172"></a>: It is the target value for the
+  maximum memory occupation (in bytes). The package uses this value to
+  decide two parameters.
+  
+<ul>
+<li>the maximum size to which the cache will grow, regardless of
+    the hit rate or the size of the unique<a name="174"></a> table.
+</li>
+<li>the maximum size to which growth of the unique table will be
+    preferred to garbage collection.
+  
+</li>
+</ul>
+  If maxMemory is set to 0, CUDD tries to guess a good value based on
+  the available memory.
+</li>
+</ul>
+A typical call to <a name="tex2html12" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_Init"><em>Cudd_Init</em></a><a name="1437"></a> may look
+like this:
+<pre>  manager = Cudd_Init(0,0,CUDD_UNIQUE_SLOTS,CUDD_CACHE_SLOTS,0);
+</pre>
+To reclaim all the memory associated with a manager, an application
+must call <a name="tex2html13" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_Quit"><em>Cudd_Quit</em></a><a name="1439"></a>. This is normally
+done before exiting.
+
+<p>
+
+</p><h2><a name="SECTION00034000000000000000"></a>
+<a name="sec:params"></a>
+<br>
+Setting Parameters
+</h2>
+
+<p>
+The package provides several functions to set the parameters that
+control various functions. For instance, the package has an automatic
+way of determining whether a larger unique<a name="187"></a> table
+would make the application run faster. In that case, the package
+enters a ``fast growth<a name="188"></a>" mode in which resizing of
+the unique subtables is favored over garbage<a name="189"></a>
+collection. When the unique table reaches a given size, however, the
+package returns to the normal ``slow growth" mode, even though the
+conditions that caused the transition to fast growth still prevail.
+The limit size for fast growth<a name="190"></a> can be read by <a name="tex2html14" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadLooseUpTo"><em>  Cudd_ReadLooseUpTo</em></a><a name="1441"></a> and changed
+by <a name="tex2html15" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_SetLooseUpTo"><em>Cudd_SetLooseUpTo</em></a><a name="1443"></a>.  Similar
+pairs of functions exist for several other parameters. See also
+Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node4.html#sec:stats">4.8</a>.
+
+</p><p>
+
+</p><h2><a name="SECTION00035000000000000000"></a>
+<a name="199"></a><a name="sec:const"></a>
+<br>
+Constant Functions
+</h2>
+
+<p>
+The CUDD Package defines several constant functions. These functions
+are created when the manager<a name="201"></a> is initialized, and are accessible
+through the manager itself.
+
+</p><p>
+
+</p><h3><a name="SECTION00035100000000000000"></a>
+<a name="203"></a><a name="204"></a><a name="sec:zero"></a>
+<br>
+One, Logic Zero, and Arithmetic Zero
+</h3>
+
+<p>
+The constant<a name="206"></a> 1 (returned by <a name="tex2html16" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadOne"><em>  Cudd_ReadOne</em></a><a name="1445"></a>) is common to BDDs,
+ADDs, and ZDDs.  However, its meaning is different for ADDs and BDDs,
+on the one hand, and ZDDs, on the other hand. The diagram consisting
+of the constant 1 node only represents the constant 1 function for
+ADDs and BDDs. For ZDDs, its meaning depends on the number of
+variables: It is the conjunction of the complements of all variables.
+Conversely, the representation of the constant 1 function depends on
+the number of variables. The constant 1 function of <img width="17" height="19" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img4.png" alt="$n$"> variables is
+returned by <a name="tex2html17" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadZddOne"><em>Cudd_ReadZddOne</em></a><a name="1447"></a>.
+
+</p><p>
+The constant 0 is common to ADDs and ZDDs, but not to BDDs.  The
+BDD<a name="213"></a> logic 0 is <b>not</b> associated
+with the constant 0 function: It is obtained by complementation (<a name="tex2html18" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_Not"><em>  Cudd_Not</em></a><a name="1449"></a>) of the constant 1. (It is also
+returned by <a name="tex2html19" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadLogicZero"><em>  Cudd_ReadLogicZero</em></a><a name="1451"></a>.)  All
+other constants are specific to ADDs.
+
+</p><p>
+
+</p><h3><a name="SECTION00035200000000000000"></a>
+<a name="sec:predef-const"></a>
+<br>
+Predefined Constants
+</h3>
+
+<p>
+Besides 0 (returned by <a name="tex2html20" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadZero"><em>Cudd_ReadZero</em></a><a name="1453"></a>)
+and 1, the following constant<a name="226"></a> functions are
+created at initialization time.
+
+</p><ol>
+<li>PlusInfinity<a name="228"></a> and
+  MinusInfinity<a name="229"></a>: On computers implementing the
+  IEEE<a name="230"></a> standard 754 for
+  floating-point<a name="231"></a> arithmetic, these two constants
+  are set to the signed infinities<a name="232"></a>. On the DEC
+  Alphas<a name="233"></a>, the option <code>-ieee_with_no_inexact</code> or
+  <code>-ieee_with_inexact</code> must be passed to the DEC compiler to get
+  support of the IEEE standard. (The compiler still produces a
+  warning, but it can be ignored.) Compiling<a name="234"></a> with
+  those options may cause substantial performance degradation on the
+  Evolution IV CPUs. (Especially if the application does use the
+  infinities.)  The problem is reportedly solved in the Evolution V
+  CPUs.  If <tt>gcc<a name="235"></a></tt> is used to compile CUDD on the
+  Alphas, the symbol <tt>HAVE_IEEE_754<a name="236"></a></tt> must
+  be undefined. (See the Makefile<a name="237"></a> for the details.)
+  The values of these constants are returned by <a name="tex2html21" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadPlusInfinity"><em>    Cudd_ReadPlusInfinity</em></a><a name="1455"></a> and <a name="tex2html22" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadMinusInfinity"><em>    Cudd_ReadMinusInfinity</em></a><a name="1457"></a>.
+</li>
+<li>Epsilon<a name="244"></a>: This constant, initially set to
+
+<img width="49" height="22" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img5.png" alt="$10^{-12}$">, is used in comparing floating point values for equality.
+  Its value is returned by <a name="tex2html23" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadEpsilon"><em>    Cudd_ReadEpsilon</em></a><a name="1459"></a>, and it can be
+
+modified by calling <a name="tex2html24" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_SetEpsilon"><em>    Cudd_SetEpsilon</em></a><a name="1461"></a>. Unlike the other
+
+constants, it does not correspond to a node.
+</li>
+</ol>
+
+<p>
+
+</p><h3><a name="SECTION00035300000000000000"></a>
+<a name="254"></a><a name="sec:background"></a>
+<br>
+Background
+</h3>
+
+<p>
+The background value is a constant<a name="256"></a> typically used
+to represent non-existing arcs in graphs. Consider a shortest path
+problem. Two nodes that are not connected by an arc can be regarded as
+being joined by an arc<a name="257"></a> of infinite length. In
+shortest path problems, it is therefore convenient to set the
+background value to PlusInfinity<a name="258"></a>. In network flow
+problems, on the other hand, two nodes not connected by an arc can be
+regarded as joined by an arc<a name="259"></a> of 0 capacity.
+For these problems, therefore, it is more convenient to set the
+background value to 0.  In general, when representing
+sparse<a name="260"></a> matrices, the background value is the value that
+is assumed implicitly.
+
+</p><p>
+At initialization, the background value is set to 0. It can be read
+with <a name="tex2html25" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadBackground"><em>Cudd_ReadBackground</em></a><a name="1463"></a>,
+and modified with <a name="tex2html26" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_SetBackground"><em>Cudd_SetBackground</em></a>.  The background value
+affects procedures that read sparse matrices/graphs (<a name="tex2html27" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addRead"><em>  Cudd_addRead</em></a><a name="1465"></a> and <a name="tex2html28" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addHarwell"><em>  Cudd_addHarwell</em></a><a name="1467"></a>), procedures that
+print out sum-of-product<a name="272"></a> expressions
+for ADDs (<a name="tex2html29" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_PrintMinterm"><em>  Cudd_PrintMinterm</em></a><a name="1469"></a>), generators
+of cubes (<a name="tex2html30" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ForeachCube"><em>Cudd_ForeachCube</em></a><a name="1471"></a>),
+and procedures that count minterms<a name="279"></a> (<a name="tex2html31" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_CountMinterm"><em>  Cudd_CountMinterm</em></a><a name="1473"></a>).
+
+</p><p>
+
+</p><h3><a name="SECTION00035400000000000000"></a>
+<a name="sec:newconst"></a>
+<br>
+New Constants
+</h3>
+
+<p>
+New constant<a name="285"></a> can be created by calling <a name="tex2html32" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addConst"><em>  Cudd_addConst</em></a><a name="1475"></a>. This function will
+retrieve the ADD<a name="289"></a> for the desired
+constant, if it already exist, or it will create a new one. Obviously,
+new constants should only be used when manipulating ADDs.
+
+</p><p>
+
+</p><h2><a name="SECTION00036000000000000000"></a>
+<a name="sec:newvar"></a>
+<br>
+Creating Variables
+</h2>
+
+<p>
+Decision diagrams are typically created by combining simpler decision
+diagrams. The simplest decision diagrams, of course, cannot be created
+in that way.  Constant functions have been discussed in
+Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:const">3.5</a>. In this section we discuss the simple
+variable functions, also known as <em>  projection<a name="293"></a> functions</em>.
+
+</p><p>
+
+</p><h3><a name="SECTION00036100000000000000"></a>
+<a name="sec:BDDADDvar"></a>
+<br>
+New BDD and ADD Variables
+</h3>
+
+<p>
+The projection<a name="296"></a> functions are distinct for
+BDDs and ADDs. A projection function for BDDs consists of an internal
+node with both outgoing arcs pointing to the constant 1. The <em>  else</em> arc<a name="298"></a> is complemented.
+
+</p><p>
+An ADD projection function, on the other hand, has the <em>else</em>
+pointer directed to the arithmetic<a name="300"></a> zero
+function. One should never mix the two types of variables. BDD
+variables should be used when manipulating BDDs, and ADD variables
+should be used when manipulating ADDs.  Three functions are provided
+to create BDD variables:
+
+</p><ul>
+<li><a name="tex2html33" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddIthVar"><em>Cudd_bddIthVar</em></a><a name="1477"></a>: Returns
+
+the projection<a name="305"></a> function with index <img width="12" height="19" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img6.png" alt="$i$">.
+  If the function does not exist, it is created.
+</li>
+<li><a name="tex2html34" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddNewVar"><em>Cudd_bddNewVar</em></a><a name="1479"></a>: Returns a
+
+new projection<a name="309"></a> function, whose index is
+  the largest index in use at the time of the call, plus 1.
+</li>
+<li><a name="tex2html35" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddNewVarAtLevel"><em>    Cudd_bddNewVarAtLevel</em></a><a name="1481"></a>:
+
+Similar to <a name="tex2html36" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddNewVar"><em>Cudd_bddNewVar</em></a><a name="1483"></a>.  In
+
+addition it allows to specify the position in the variable
+  order<a name="316"></a> at which the new variable should be
+  inserted. By contrast, <a name="tex2html37" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddNewVar"><em>    Cudd_bddNewVar</em></a><a name="1485"></a> adds the new
+
+variable at the end of the order.
+</li>
+</ul>
+The analogous functions for ADDs are <a name="tex2html38" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addIthVar"><em>  Cudd_addIthVar</em></a><a name="1487"></a>, <a name="tex2html39" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addNewVar"><em>  Cudd_addNewVar</em></a><a name="1489"></a>, and <a name="tex2html40" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addNewVarAtLevel"><em>  Cudd_addNewVarAtLevel</em></a><a name="1491"></a>.
+
+<p>
+
+</p><h3><a name="SECTION00036200000000000000"></a>
+<a name="331"></a><a name="sec:ZDDvars"></a>
+<br>
+New ZDD Variables
+</h3>
+
+<p>
+Unlike the projection functions of BDDs and ADDs, the
+projection<a name="333"></a> functions of ZDDs have diagrams
+with <img width="47" height="34" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img7.png" alt="$n+1$"> nodes, where <img width="17" height="19" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img4.png" alt="$n$"> is the number of variables. Therefore the
+ZDDs of the projection functions change when new variables are added.
+This will be discussed in Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:basicZDD">3.9</a>. Here we assume
+that the number of variables is fixed. The ZDD of the <img width="12" height="19" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img6.png" alt="$i$">-th
+projection function is returned by <a name="tex2html41" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddIthVar"><em>  Cudd_zddIthVar</em></a><a name="1493"></a>.
+
+</p><p>
+
+</p><h2><a name="SECTION00037000000000000000"></a>
+<a name="339"></a><a name="sec:basicBDD"></a>
+<br>
+Basic BDD Manipulation
+</h2>
+
+<p>
+Common manipulations of BDDs can be accomplished by calling <a name="tex2html42" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddIte"><em>  Cudd_bddIte</em></a>.  This function takes three BDDs, <img width="17" height="35" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img8.png" alt="$f$">, <img width="15" height="34" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img9.png" alt="$g$">, and <img width="17" height="19" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img10.png" alt="$h$">,
+as arguments and computes <!-- MATH
+ $f\cdot g + f'\cdot h$
+ -->
+<img width="97" height="37" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img11.png" alt="$f\cdot g + f&#39;\cdot h$">. Like all the
+functions that create new BDDs or ADDs, <a name="tex2html43" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddIte"><em>  Cudd_bddIte</em></a><a name="1495"></a> returns a result that must
+be explicitly referenced by the caller. <a name="tex2html44" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddIte"><em>Cudd_bddIte</em></a>
+can be
+used to implement all two-argument boolean functions. However, the
+package also provides <a name="tex2html45" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddAnd"><em>Cudd_bddAnd</em></a><a name="1497"></a>
+as well as the other two-operand boolean functions, which are slightly
+more efficient when a two-operand function is called for. The
+following fragment of code illustrates how to build the BDD for the
+function <!-- MATH
+ $f = x_0'x_1'x_2'x_3'$
+ -->
+<img width="110" height="37" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img12.png" alt="$f = x_0&#39;x_1&#39;x_2&#39;x_3&#39;$">.
+</p><pre>        DdManager *manager;
+        DdNode *f, *var, *tmp;
+        int i;
+
+        ...
+
+        f = Cudd_ReadOne(manager);
+        Cudd_Ref(f);
+        for (i = 3; i &gt;= 0; i--) {
+            var = Cudd_bddIthVar(manager,i);
+            tmp = Cudd_bddAnd(manager,Cudd_Not(var),f);
+            Cudd_Ref(tmp);
+            Cudd_RecursiveDeref(manager,f);
+            f = tmp;
+        }
+</pre>
+This example illustrates the following points:
+
+<ul>
+<li>Intermediate results must be ``referenced" and ``dereferenced."
+  However, <tt>var</tt> is a projection<a name="355"></a>
+  function, and its reference<a name="356"></a> count is always
+  greater than 0. Therefore, there is no call to <a name="tex2html46" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_Ref"><em>    Cudd_Ref</em></a><a name="1499"></a>.
+</li>
+<li>The new <tt>f</tt> must be assigned to a temporary variable (<tt>    tmp</tt> in this example). If the result of <a name="tex2html47" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddAnd"><em>    Cudd_bddAnd</em></a><a name="1501"></a> were assigned directly
+
+to <tt>f</tt>, the old <tt>f</tt> would be lost, and there would be no way
+  to free its nodes.
+</li>
+<li>The statement <tt>f = tmp</tt> has the same effect as:
+<pre>            f = tmp;
+            Cudd_Ref(f);
+            Cudd_RecursiveDeref(manager,tmp);
+</pre>
+  but is more efficient. The reference<a name="370"></a> is
+  ``passed" from <tt>tmp</tt> to <tt>f</tt>, and <tt>tmp</tt> is now ready to
+  be reutilized.
+</li>
+<li>It is normally more efficient to build BDDs ``bottom-up." This
+  is why the loop goes from 3 to 0. Notice, however, that after
+  variable reordering, higher index does not necessarily mean ``closer
+  to the bottom." Of course, in this simple example, efficiency is not
+  a concern.
+</li>
+<li>Had we wanted to conjoin the variables in a bottom-up fashion
+  even after reordering, we should have used <a name="tex2html48" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadInvPerm"><em>    Cudd_ReadInvPerm</em></a><a name="1503"></a>.  One has to be
+
+careful, though, to fix the order of conjunction before entering the
+  loop. Otherwise, if reordering takes place, it is possible to use
+  one variable twice and skip another variable.
+</li>
+</ul>
+
+<p>
+
+</p><h2><a name="SECTION00038000000000000000"></a>
+<a name="379"></a><a name="sec:basicADD"></a>
+<br>
+Basic ADD Manipulation
+</h2>
+
+<p>
+The most common way to manipulate ADDs is via <a name="tex2html49" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addApply"><em>  Cudd_addApply</em></a><a name="1505"></a>.  This function can
+apply a wide variety of operators to a pair of ADDs.  Among the
+available operators are addition, multiplication, division, minimum,
+maximum, and boolean operators that work on ADDs whose leaves are
+restricted to 0 and 1 (0-1 ADDs).
+
+</p><p>
+The following fragment of code illustrates how to build the ADD for
+the function <!-- MATH
+ $f = 5x_0x_1x_2x_3$
+ -->
+<img width="119" height="35" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img13.png" alt="$f = 5x_0x_1x_2x_3$">.
+</p><pre>        DdManager *manager;
+        DdNode *f, *var, *tmp;
+        int i;
+
+        ...
+
+        f = Cudd_addConst(manager,5);
+        Cudd_Ref(f);
+        for (i = 3; i &gt;= 0; i--) {
+            var = Cudd_addIthVar(manager,i);
+            Cudd_Ref(var);
+            tmp = Cudd_addApply(manager,Cudd_addTimes,var,f);
+            Cudd_Ref(tmp);
+            Cudd_RecursiveDeref(manager,f);
+            Cudd_RecursiveDeref(manager,var);
+            f = tmp;
+        }
+</pre>
+This example, contrasted to the example of BDD manipulation,
+illustrates the following points:
+
+<ul>
+<li>The ADD projection<a name="387"></a> function are not
+  maintained by the manager.  It is therefore necessary to
+  reference<a name="388"></a> and
+  dereference<a name="389"></a> them.
+</li>
+<li>The product of two ADDs is computed by calling <a name="tex2html50" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addApply"><em>    Cudd_addApply</em></a><a name="1507"></a> with <a name="tex2html51" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addTimes"><em>    Cudd_addTimes</em></a><a name="1509"></a> as parameter.  There
+
+is no ``apply'' function for BDDs, because <a name="tex2html52" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddAnd"><em>    Cudd_bddAnd</em></a><a name="1511"></a> and <a name="tex2html53" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddXor"><em>    Cudd_bddXor</em></a><a name="1513"></a> plus complementation are
+
+sufficient to implement all two-argument boolean functions.
+</li>
+</ul>
+
+<p>
+
+</p><h2><a name="SECTION00039000000000000000"></a>
+<a name="404"></a><a name="sec:basicZDD"></a>
+<br>
+Basic ZDD Manipulation
+</h2>
+
+<p>
+ZDDs are often generated by converting<a name="406"></a>
+existing BDDs. (See Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:convertZ">3.11</a>.) However, it is also
+possible to build ZDDs by applying boolean operators to other ZDDs,
+starting from constants and projection<a name="408"></a>
+functions.  The following fragment of code illustrates how to build
+the ZDD for the function <!-- MATH
+ $f = x_0'+x_1'+x_2'+x_3'$
+ -->
+<img width="174" height="37" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img14.png" alt="$f = x_0&#39;+x_1&#39;+x_2&#39;+x_3&#39;$">. We assume that the
+four variables already exist in the manager when the ZDD for <img width="17" height="35" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img8.png" alt="$f$"> is
+built. Note the use of De Morgan's law.
+</p><pre>        DdManager *manager;
+        DdNode *f, *var, *tmp;
+        int i;
+
+        manager = Cudd_Init(0,4,CUDD_UNIQUE_SLOTS,
+                            CUDD_CACHE_SLOTS,0);
+        ...
+
+        tmp = Cudd_ReadZddOne(manager,0);
+        Cudd_Ref(tmp);
+        for (i = 3; i &gt;= 0; i--) {
+            var = Cudd_zddIthVar(manager,i);
+            Cudd_Ref(var);
+            f = Cudd_zddIntersect(manager,var,tmp);
+            Cudd_Ref(f);
+            Cudd_RecursiveDerefZdd(manager,tmp);
+            Cudd_RecursiveDerefZdd(manager,var);
+            tmp = f;
+        }
+        f = Cudd_zddDiff(manager,Cudd_ReadZddOne(manager,0),tmp);
+        Cudd_Ref(f);
+        Cudd_RecursiveDerefZdd(manager,tmp);
+</pre>
+This example illustrates the following points:
+
+<ul>
+<li>The projection<a name="412"></a> functions are
+  referenced, because they are not maintained by the manager.
+</li>
+<li>Complementation is obtained by subtracting from the constant 1
+  function.
+</li>
+<li>The result of <a name="tex2html54" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadZddOne"><em>    Cudd_ReadZddOne</em></a><a name="1515"></a> does not
+
+require referencing.
+</li>
+</ul>
+CUDD provides functions for the manipulation of
+covers<a name="417"></a> represented by ZDDs. For instance, <a name="tex2html55" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddIsop"><em>  Cudd_zddIsop</em></a><a name="1517"></a> builds a ZDD
+representing an irredundant<a name="421"></a> sum of
+products for the incompletely specified function defined by the two
+BDDs <img width="18" height="19" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img15.png" alt="$L$"> and <img width="20" height="19" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img16.png" alt="$U$">. <a name="tex2html56" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddWeakDiv"><em>  Cudd_zddWeakDiv</em></a><a name="1519"></a> performs the weak
+division of two covers given as ZDDs.  These functions expect the two
+ZDD variables corresponding to the two literals of the function variable
+to be adjacent.  One has to create variable groups (see
+Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:reordZ">3.14</a>) for reordering<a name="426"></a> of
+the ZDD variables to work.  BDD automatic reordering is safe even
+without groups: If realignment of ZDD and ADD/BDD variables is requested
+(see Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:consist">3.15</a>) groups will be kept adjacent.
+
+<p>
+
+</p><h2><a name="SECTION000310000000000000000"></a>
+<a name="429"></a>
+<a name="430"></a><a name="sec:convert"></a>
+<br>
+Converting ADDs to BDDs and Vice Versa
+</h2>
+
+<p>
+Several procedures are provided to convert ADDs to BDDs, according to
+different criteria. (<a name="tex2html57" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addBddPattern"><em>  Cudd_addBddPattern</em></a><a name="1521"></a>, <a name="tex2html58" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addBddInterval"><em>  Cudd_addBddInterval</em></a><a name="1523"></a>, and <a name="tex2html59" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addBddThreshold"><em>  Cudd_addBddThreshold</em></a><a name="1525"></a>.) The
+conversion from BDDs to ADDs (<a name="tex2html60" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_BddToAdd"><em>  Cudd_BddToAdd</em></a><a name="1527"></a>) is based on the
+simple principle of mapping the logical 0<a name="444"></a> and 1 on
+the arithmetic<a name="445"></a> 0 and 1.  It is also possible to
+convert an ADD with integer values (more precisely, floating point
+numbers with 0 fractional part) to an array of BDDs by repeatedly
+calling <a name="tex2html61" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addIthBit"><em>Cudd_addIthBit</em></a><a name="1529"></a>.
+
+</p><p>
+
+</p><h2><a name="SECTION000311000000000000000"></a>
+<a name="450"></a>
+<a name="451"></a><a name="sec:convertZ"></a>
+<br>
+Converting BDDs to ZDDs and Vice Versa
+</h2>
+
+<p>
+Many applications first build a set of BDDs and then derive ZDDs from
+the BDDs. These applications should create the manager with 0
+ZDD<a name="453"></a> variables and
+create the BDDs. Then they should call <a name="tex2html62" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddVarsFromBddVars"><em>  Cudd_zddVarsFromBddVars</em></a><a name="1531"></a> to
+create the necessary ZDD variables--whose number is likely to be
+known once the BDDs are available.  This approach eliminates the
+difficulties that arise when the number of ZDD variables changes while
+ZDDs are being built.
+
+</p><p>
+The simplest conversion from BDDs to ZDDs is a simple change of
+representation, which preserves the functions. Simply put, given a BDD
+for <img width="17" height="35" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img8.png" alt="$f$">, a ZDD for <img width="17" height="35" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img8.png" alt="$f$"> is requested. In this case the correspondence
+between the BDD variables and ZDD variables is one-to-one. Hence, <a name="tex2html63" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddVarsFromBddVars"><em>  Cudd_zddVarsFromBddVars</em></a>
+should be called with the <em>  multiplicity</em> parameter equal to 1. The conversion proper can then
+be performed by calling <a name="tex2html64" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddPortFromBdd"><em>  Cudd_zddPortFromBdd</em></a><a name="1533"></a>. The
+inverse transformation is performed by <a name="tex2html65" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddPortToBdd"><em>  Cudd_zddPortToBdd</em></a><a name="1535"></a>.
+
+</p><p>
+ZDDs are quite often used for the representation of <em>  covers</em><a name="467"></a>. This is normally done by associating
+two ZDD variables to each variable of the function. (And hence,
+typically, to each BDD variable.) One ZDD variable is associated with
+the positive literal of the BDD variable, while the other ZDD variable
+is associated with the negative literal.  A call to <a name="tex2html66" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddVarsFromBddVars"><em>  Cudd_zddVarsFromBddVars</em></a><a name="1537"></a>
+with <em>multiplicity</em> equal to 2 will associate to BDD variable
+<img width="12" height="19" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img6.png" alt="$i$"> the two ZDD variables <img width="21" height="19" align="BOTTOM" border="0" src="./User&#39;s Manual_files/img17.png" alt="$2i$"> and <img width="51" height="34" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img18.png" alt="$2i+1$">.
+
+</p><p>
+If a BDD variable group tree exists when <a name="tex2html67" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddVarsFromBddVars"><em>  Cudd_zddVarsFromBddVars</em></a>
+is called (see Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:group">3.13</a>)
+the function generates a ZDD variable group tree consistent to it.  In
+any case, all the ZDD variables derived from the same BDD variable are
+clustered into a group.
+
+</p><p>
+If the ZDD for <img width="17" height="35" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img8.png" alt="$f$"> is created and later a new ZDD variable is added to
+the manager, the function represented by the existing ZDD changes.
+Suppose, for instance, that two variables are initially created, and
+that the ZDD for <img width="97" height="35" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img19.png" alt="$f = x_0 + x_1$"> is built. If a third variable is
+added, say <img width="24" height="34" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img20.png" alt="$x_2$">, then the ZDD represents <!-- MATH
+ $g = (x_0 + x_1) x_2'$
+ -->
+<img width="126" height="37" align="MIDDLE" border="0" src="./User&#39;s Manual_files/img21.png" alt="$g = (x_0 + x_1) x_2&#39;$">
+instead.  This change in function obviously applies regardless of what
+use is made of the ZDD. However, if the ZDD is used to represent a
+cover<a name="475"></a>, the cover itself is not changed by the
+addition of new variable. (What changes is the
+characteristic<a name="476"></a> function of the cover.)
+
+</p><p>
+
+</p><h2><a name="SECTION000312000000000000000"></a>
+<a name="478"></a><a name="sec:reorder"></a>
+<br>
+Variable Reordering for BDDs and ADDs
+</h2>
+
+<p>
+The CUDD package provides a rich set of
+dynamic<a name="480"></a> reordering algorithms.  Some of them
+are slight variations of existing techniques
+[<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Rudell93">16</a>,<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Drechs95">6</a>,<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Bollig95">2</a>,<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Ishiur91">10</a>,<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Plessi93">15</a>,<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Jeong93">11</a>]; some
+others have been developed specifically for this package
+[<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Panda94">14</a>,<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Panda95b">13</a>].
+
+</p><p>
+Reordering affects a unique<a name="483"></a> table. This means that
+BDDs and ADDs, which share the same unique table are simultaneously
+reordered. ZDDs, on the other hand, are reordered separately. In the
+following we discuss the reordering of BDDs and ADDs. Reordering for
+ZDDs is the subject of Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:reordZ">3.14</a>.
+
+</p><p>
+Reordering of the variables can be invoked directly by the application
+by calling <a name="tex2html68" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReduceHeap"><em>Cudd_ReduceHeap</em></a><a name="1539"></a>. Or it
+can be automatically triggered by the package when the number of nodes
+has reached a given threshold<a name="488"></a>.  (The
+threshold is initialized and automatically adjusted after each
+reordering by the package.) To enable automatic dynamic reordering
+(also called <em>asynchronous<a name="489"></a></em>
+dynamic reordering in this document) the application must call <a name="tex2html69" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_AutodynEnable"><em>  Cudd_AutodynEnable</em></a><a name="1541"></a>.  Automatic
+dynamic reordering can subsequently be disabled by calling <a name="tex2html70" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_AutodynDisable"><em>  Cudd_AutodynDisable</em></a><a name="1543"></a>.
+
+</p><p>
+All reordering methods are available in both the case of direct call
+to <a name="tex2html71" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReduceHeap"><em>Cudd_ReduceHeap</em></a><a name="1545"></a> and the case of
+automatic invocation. For many methods, the reordering procedure is
+iterated until no further improvement is obtained. We call these
+methods the <em>converging<a name="499"></a></em> methods.
+When constraints are imposed on the relative position of variables
+(see Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:group">3.13</a>) the reordering methods apply inside the
+groups. The groups<a name="501"></a> themselves are reordered by
+sifting<a name="502"></a>.  Each method is identified by a
+constant of the enumerated type <em>  Cudd_ReorderingType<a name="503"></a></em>
+defined in <em>cudd.h<a name="504"></a></em> (the external
+header<a name="505"></a> file of the CUDD package):
+
+</p><p>
+</p><dl>
+<dt><strong>CUDD_REORDER_NONE<a name="507"></a>:</strong></dt>
+<dd>This method
+  causes no reordering.
+</dd>
+<dt><strong>CUDD_REORDER_SAME<a name="508"></a>:</strong></dt>
+<dd>If passed to
+  <a name="tex2html72" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_AutodynEnable"><em>Cudd_AutodynEnable</em></a><a name="1547"></a>, this
+
+method leaves the current method for automatic reordering unchanged.
+  If passed to <a name="tex2html73" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReduceHeap"><em>Cudd_ReduceHeap</em></a><a name="1549"></a>,
+
+this method causes the current method for automatic reordering to be
+  used.
+</dd>
+<dt><strong>CUDD_REORDER_RANDOM<a name="515"></a>:</strong></dt>
+<dd>Pairs of
+  variables are randomly chosen, and swapped in the order. The swap is
+  performed by a series of swaps of adjacent variables. The best order
+  among those obtained by the series of swaps is retained. The number
+  of pairs chosen for swapping<a name="516"></a> equals the
+  number of variables in the diagram.
+</dd>
+<dt><strong>CUDD_REORDER_RANDOM_PIVOT<a name="517"></a>:</strong></dt>
+<dd>Same as CUDD_REORDER_RANDOM, but the two variables are chosen so
+  that the first is above the variable with the largest number of
+  nodes, and the second is below that variable.  In case there are
+  several variables tied for the maximum number of nodes, the one
+  closest to the root is used.
+</dd>
+<dt><strong>CUDD_REORDER_SIFT<a name="518"></a>:</strong></dt>
+<dd>This method is
+  an implementation of Rudell's sifting<a name="519"></a>
+  algorithm [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Rudell93">16</a>]. A simplified description of sifting is as
+  follows: Each variable is considered in turn. A variable is moved up
+  and down in the order so that it takes all possible positions. The
+  best position is identified and the variable is returned to that
+  position.
+
+<p>
+In reality, things are a bit more complicated. For instance, there
+  is a limit on the number of variables that will be sifted. This
+  limit can be read with <a name="tex2html74" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadSiftMaxVar"><em>    Cudd_ReadSiftMaxVar</em></a><a name="1551"></a> and set
+
+with <a name="tex2html75" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_SetSiftMaxVar"><em>Cudd_SetSiftMaxVar</em></a><a name="1553"></a>. In
+
+addition, if the diagram grows too much while moving a variable up
+  or down, that movement is terminated before the variable has reached
+  one end of the order. The maximum ratio by which the diagram is
+  allowed to grow while a variable is being sifted can be read with
+  <a name="tex2html76" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadMaxGrowth"><em>Cudd_ReadMaxGrowth</em></a><a name="1555"></a> and
+
+set with <a name="tex2html77" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_SetMaxGrowth"><em>Cudd_SetMaxGrowth</em></a><a name="1557"></a>.
+</p></dd>
+<dt><strong>CUDD_REORDER_SIFT_CONVERGE<a name="533"></a>:</strong></dt>
+<dd>This is the converging<a name="534"></a> variant of
+
+CUDD_REORDER_SIFT.
+</dd>
+<dt><strong>CUDD_REORDER_SYMM_SIFT<a name="535"></a>:</strong></dt>
+<dd>This method is an implementation of
+  symmetric<a name="536"></a> sifting [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Panda94">14</a>]. It is
+  similar to sifting, with one addition: Variables that become
+  adjacent during sifting are tested for symmetry<a name="538"></a>. If
+  they are symmetric, they are linked in a group.  Sifting then
+  continues with a group being moved, instead of a single variable.
+  After symmetric sifting has been run, <a name="tex2html78" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_SymmProfile"><em>    Cudd_SymmProfile</em></a><a name="1559"></a> can be called
+
+to report on the symmetry groups found. (Both positive and negative
+  symmetries are reported.)
+</dd>
+<dt><strong>CUDD_REORDER_SYMM_SIFT_CONV<a name="542"></a>:</strong></dt>
+<dd>This is the converging<a name="543"></a> variant of
+  CUDD_REORDER_SYMM_SIFT.
+</dd>
+<dt><strong>CUDD_REORDER_GROUP_SIFT<a name="544"></a>:</strong></dt>
+<dd>This method is an implementation of group<a name="545"></a>
+  sifting [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Panda95b">13</a>]. It is similar to symmetric sifting, but
+  aggregation<a name="547"></a> is not restricted to symmetric
+  variables.
+</dd>
+<dt><strong>CUDD_REORDER_GROUP_SIFT_CONV<a name="548"></a>:</strong></dt>
+<dd>This method repeats until convergence the combination of
+  CUDD_REORDER_GROUP_SIFT and CUDD_REORDER_WINDOW4.
+</dd>
+<dt><strong>CUDD_REORDER_WINDOW2<a name="549"></a>:</strong></dt>
+<dd>This
+  method implements the window<a name="550"></a> permutation
+  approach of Fujita [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Fujita91b">8</a>] and Ishiura [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Ishiur91">10</a>].
+  The size of the window is 2.
+</dd>
+<dt><strong>CUDD_REORDER_WINDOW3<a name="553"></a>:</strong></dt>
+<dd>Similar
+  to CUDD_REORDER_WINDOW2, but with a window of size 3.
+</dd>
+<dt><strong>CUDD_REORDER_WINDOW4<a name="554"></a>:</strong></dt>
+<dd>Similar
+  to CUDD_REORDER_WINDOW2, but with a window of size 4.
+</dd>
+<dt><strong>CUDD_REORDER_WINDOW2_CONV<a name="555"></a>:</strong></dt>
+<dd>This is the converging<a name="556"></a> variant of
+  CUDD_REORDER_WINDOW2.
+</dd>
+<dt><strong>CUDD_REORDER_WINDOW3_CONV<a name="557"></a>:</strong></dt>
+<dd>This is the converging variant of CUDD_REORDER_WINDOW3.
+</dd>
+<dt><strong>CUDD_REORDER_WINDOW4_CONV<a name="558"></a>:</strong></dt>
+<dd>This is the converging variant of CUDD_REORDER_WINDOW4.
+</dd>
+<dt><strong>CUDD_REORDER_ANNEALING<a name="559"></a>:</strong></dt>
+<dd>This
+  method is an implementation of simulated
+  annealing<a name="560"></a> for variable
+  ordering, vaguely resemblant of the algorithm of [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Bollig95">2</a>].
+  This method is potentially very slow.
+</dd>
+<dt><strong>CUDD_REORDER_GENETIC:<a name="562"></a></strong></dt>
+<dd>This
+  method is an implementation of a genetic<a name="563"></a>
+  algorithm for variable ordering, inspired by the work of Drechsler
+  [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Drechs95">6</a>]. This method is potentially very slow.
+</dd>
+<dt><strong>CUDD_REORDER_EXACT<a name="565"></a>:</strong></dt>
+<dd>This method
+  implements a dynamic programming approach to
+  exact<a name="566"></a> reordering
+  [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Held62">9</a>,<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Friedman90">7</a>,<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Ishiur91">10</a>], with improvements described in
+  [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Jeong93">11</a>]. It only stores one BDD at the time. Therefore, it is
+  relatively efficient in terms of memory.  Compared to other
+  reordering strategies, it is very slow, and is not recommended for
+  more than 16 variables.
+</dd>
+</dl>
+So far we have described methods whereby the package selects an order
+automatically. A given order of the variables can also be imposed by
+calling <a name="tex2html79" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ShuffleHeap"><em>Cudd_ShuffleHeap</em></a><a name="1561"></a>.
+
+<p>
+
+</p><h2><a name="SECTION000313000000000000000"></a>
+<a name="574"></a><a name="sec:group"></a>
+<br>
+Grouping Variables
+</h2>
+
+<p>
+CUDD allows the application to specify constraints on the positions of
+group of variables. It is possible to request that a group of
+contiguous variables be kept contiguous by the reordering procedures.
+It is also possible to request that the relative order of some groups
+of variables be left unchanged. The constraints on the order are
+specified by means of a tree<a name="576"></a>, which is created in
+one of two ways:
+
+</p><ul>
+<li>By calling <a name="tex2html81" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_MakeTreeNode"><em>Cudd_MakeTreeNode</em></a><a name="1563"></a>.
+</li>
+<li>By calling the functions of the MTR<a name="581"></a> library
+
+(part of the distribution), and by registering the result with the
+  manager using <a name="tex2html82" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_SetTree"><em>Cudd_SetTree</em></a><a name="1565"></a>. The
+
+current tree registered with the manager can be read with <a name="tex2html83" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReadTree"><em>    Cudd_ReadTree</em></a><a name="1567"></a>.
+</li>
+</ul>
+
+<p>
+Each node in the tree represents a range of variables. The lower bound
+of the range is given by the <em>low</em> field of the node, and the
+size of the group is given by the <em>size</em> field of the
+node.<a name="tex2html80" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/footnode.html#foot1315"><sup>2</sup></a>  The variables in
+each range are kept contiguous. Furthermore, if a node is marked with
+the MTR_FIXED<a name="593"></a> flag, then the relative order of the
+variable ranges associated to its children is not changed.  As an
+example, suppose the initial variable order is:
+</p><pre>        x0, y0, z0, x1, y1, z1, ... , x9, y9, z9.
+</pre>
+Suppose we want to keep each group of three variables with the same
+index (e.g., <code>x3, y3, z3</code>) contiguous, while allowing the package
+to change the order of the groups. We can accomplish this with the
+following code:
+<pre>        for (i = 0; i &lt; 10; i++) {
+            (void) Cudd_MakeTreeNode(manager,i*3,3,MTR_DEFAULT);
+        }
+</pre>
+If we want to keep the order within each group of variables
+fixed (i.e., <code>x</code> before <code>y</code> before <code>z</code>) we need to
+change MTR_DEFAULT<a name="598"></a> into MTR_FIXED.
+
+<p>
+The <em>low</em> parameter passed to <a name="tex2html84" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_MakeTreeNode"><em>  Cudd_MakeTreeNode</em></a><a name="1569"></a> is the index
+of a variable (as opposed to its level or position in the order).  The
+group tree<a name="603"></a> can be created at any time. The result
+obviously depends on the variable order in effect at creation time.
+
+</p><p>
+It is possible to create a variable group tree also before the
+variables themselves are created. The package assumes in this case
+that the index of the variables not yet in existence will equal their
+position in the order when they are created. Therefore, applications
+that rely on <a name="tex2html85" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_bddNewVarAtLevel"><em>  Cudd_bddNewVarAtLevel</em></a><a name="1571"></a> or
+<a name="tex2html86" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_addNewVarAtLevel"><em>Cudd_addNewVarAtLevel</em></a><a name="1573"></a> to
+create new variables have to create the variables before they group
+them.
+
+</p><p>
+The reordering procedure will skip all groups whose variables are not
+yet in existence. For groups that are only partially in existence, the
+reordering procedure will try to reorder the variables already
+instantiated, without violating the adjacency constraints.
+
+</p><p>
+
+</p><h2><a name="SECTION000314000000000000000"></a>
+<a name="611"></a><a name="sec:reordZ"></a>
+<br>
+Variable Reordering for ZDDs
+</h2>
+
+<p>
+Reordering of ZDDs is done in much the same way as the reordering of
+BDDs and ADDs. The functions corresponding to <a name="tex2html87" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ReduceHeap"><em>Cudd_ReduceHeap</em></a>
+and <a name="tex2html88" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_ShuffleHeap"><em>Cudd_ShuffleHeap</em></a>
+are <a name="tex2html89" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddReduceHeap"><em>  Cudd_zddReduceHeap</em></a><a name="1575"></a> and <a name="tex2html90" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddShuffleHeap"><em>  Cudd_zddShuffleHeap</em></a><a name="1577"></a>. To enable
+dynamic<a name="623"></a> reordering, the application must
+call <a name="tex2html91" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_AutodynEnableZdd"><em>Cudd_AutodynEnableZdd</em></a><a name="1579"></a>,
+and to disable dynamic reordering, it must call <a name="tex2html92" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_AutodynDisableZdd"><em>  Cudd_AutodynDisableZdd</em></a><a name="1581"></a>.  In
+the current implementation, however, the choice of reordering methods
+for ZDDs is more limited. Specifically, these methods are available:
+
+</p><p>
+</p><dl>
+<dt><strong>CUDD_REORDER_NONE<a name="631"></a>;</strong></dt>
+<dd>
+</dd>
+<dt><strong>CUDD_REORDER_SAME<a name="632"></a>;</strong></dt>
+<dd>
+</dd>
+<dt><strong>CUDD_REORDER_RANDOM<a name="633"></a>;</strong></dt>
+<dd>
+</dd>
+<dt><strong>CUDD_REORDER_RANDOM_PIVOT<a name="634"></a>;</strong></dt>
+<dd>
+</dd>
+<dt><strong>CUDD_REORDER_SIFT<a name="635"></a>;</strong></dt>
+<dd>
+</dd>
+<dt><strong>CUDD_REORDER_SIFT_CONVERGE<a name="636"></a>;</strong></dt>
+<dd>
+</dd>
+<dt><strong>CUDD_REORDER_SYMM_SIFT<a name="637"></a>;</strong></dt>
+<dd>
+</dd>
+<dt><strong>CUDD_REORDER_SYMM_SIFT_CONV<a name="638"></a>.</strong></dt>
+<dd>
+</dd>
+</dl>
+
+<p>
+To create ZDD variable groups, the application calls <a name="tex2html93" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_MakeZddTreeNode"><em>  Cudd_MakeZddTreeNode</em></a><a name="1583"></a>.
+
+</p><p>
+
+</p><h2><a name="SECTION000315000000000000000"></a>
+<a name="sec:consist"></a>
+<br>
+Keeping Consistent Variable Orders for BDDs and ZDDs
+</h2>
+
+<p>
+Several applications that manipulate both BDDs and ZDDs benefit from
+keeping a fixed correspondence between the order of the BDD variables
+and the order of the ZDD variables. If each BDD variable corresponds
+to a group of ZDD variables, then it is often desirable that the
+groups of ZDD variables be in the same order as the corresponding BDD
+variables. CUDD allows the ZDD order to
+track the BDD order and vice versa. To have the ZDD order track
+the BDD order, the application calls <a name="tex2html94" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddRealignEnable"><em>  Cudd_zddRealignEnable</em></a><a name="1585"></a>. The
+effect of this call can be reversed by calling <a name="tex2html95" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddRealignDisable"><em>  Cudd_zddRealignDisable</em></a><a name="1587"></a>. When
+ZDD realignment is in effect, automatic reordering of ZDDs should be
+disabled.
+
+</p><p>
+
+</p><h2><a name="SECTION000316000000000000000"></a>
+<a name="652"></a><a name="sec:hooks"></a>
+<br>
+Hooks
+</h2>
+
+<p>
+Hooks in CUDD are lists of application-specified functions to be run on
+certain occasions. Each hook is identified by a constant of the
+enumerated type <a name="tex2html96" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_HookType"><em>Cudd_HookType</em></a><a name="1589"></a>. In Version
+2.4.1 hooks are defined for these occasions:
+
+</p><ul>
+<li>before garbage collection (CUDD_PRE_GC_HOOK);
+</li>
+<li>after garbage collection (CUDD_POST_GC_HOOK);
+</li>
+<li>before variable reordering (CUDD_PRE_REORDERING_HOOK);
+</li>
+<li>after variable reordering (CUDD_POST_REORDERING_HOOK).
+</li>
+</ul>
+The current implementation of hooks is experimental. A function added
+to a hook receives a pointer to the manager, a pointer to a constant
+string, and a pointer to void as arguments; it must return 1 if
+successful; 0 otherwise. The second argument is one of ``DD,''
+``BDD,'' and ``ZDD.'' This allows the hook functions to tell the type
+of diagram for which reordering or garbage collection takes place. The
+third argument varies depending on the hook. The hook functions called
+before or after garbage collection<a name="659"></a> do
+not use it. The hook functions called before
+reordering<a name="660"></a> are passed, in addition to the
+pointer to the manager, also the method used for reordering. The hook
+functions called after reordering are passed the start time. To add a
+function to a hook, one uses <a name="tex2html97" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_AddHook"><em>  Cudd_AddHook</em></a><a name="1591"></a>. The function of a given hook
+are called in the order in which they were added to the hook.  For
+sample hook functions, one may look at
+<i>Cudd_StdPreReordHook</i><a name="1593"></a> and
+<i>Cudd_StdPostReordHook</i><a name="1595"></a>.
+
+<p>
+
+</p><h2><a name="SECTION000317000000000000000"></a>
+<a name="669"></a><a name="670"></a><a name="sec:sis-vis"></a>
+<br>
+The SIS/VIS Interface
+</h2>
+
+<p>
+The CUDD package contains interface functions that emulate the
+behavior of the original BDD package used in SIS [<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#Sentov92">17</a>] and
+in the newer
+<a name="tex2html98" href="http://vlsi.colorado.edu/~vis/">VIS</a>
+[<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node7.html#VIS">4</a>]. How to build VIS with CUDD is described
+in the installation documents of VIS. (Version 1.1 and later.)
+
+</p><p>
+
+</p><h3><a name="SECTION000317100000000000000"></a>
+<a name="677"></a><a name="sec:sis"></a>
+<br>
+Using the CUDD Package in SIS
+</h3>
+
+<p>
+This section describes how to build SIS with the CUDD package.  Let
+<tt>SISDIR<a name="679"></a></tt> designate the root of the directory
+hierarchy where the sources for SIS reside. Let <tt>  CUDDDIR<a name="680"></a></tt> be the root of the directory hierarchy where
+the distribution of the CUDD package resides.  To build SIS with the
+CUDD package, follow these steps.
+
+</p><ol>
+<li>Create directories <tt>SISDIR/sis/cudd</tt> and <tt>    SISDIR/sis/mtr</tt>.
+</li>
+<li>Copy all files from <tt>CUDDDIR/cudd</tt> and <tt>CUDDDIR/sis</tt> to
+  <tt>SISDIR/sis/cudd</tt> and all files from <tt>CUDDDIR/mtr</tt> to <tt>  SISDIR/sis/mtr</tt>.
+</li>
+<li>Copy <tt>CUDDDIR/cudd/doc/cudd.doc</tt> to <tt>SISDIR/sis/cudd</tt>;
+  also copy <tt>CUDDDIR/mtr/doc/mtr.doc</tt> to <tt>SISDIR/sis/mtr</tt>.
+</li>
+<li>In <tt>SISDIR/sis/cudd</tt> make <tt>bdd.h</tt> a symbolic link to
+  <tt>cuddBdd.h</tt>. (That is: <tt>ln -s cuddBdd.h bdd.h</tt>.)
+</li>
+<li>In <tt>SISDIR/sis/cudd</tt> delete <tt>Makefile</tt> and rename <tt>    Makefile.sis</tt> as <tt>Makefile</tt>. Do the same in <tt>    SISDIR/sis/mtr</tt>.
+</li>
+<li>Copy <tt>CUDDDIR/sis/st.[ch]</tt> and <tt>CUDDDIR/st/doc/st.doc</tt>
+  to <tt>SISDIR/sis/st</tt>. (This will overwrite the original files: You
+  may want to save them beforehand.)
+</li>
+<li>From <tt>CUDDDIR/util</tt> copy <tt>datalimit.c</tt>
+  to <tt>SISDIR/sis/util</tt>. Update <tt>util.h</tt> and <tt>Makefile</tt>
+  in <tt>SISDIR/sis/util</tt>. Specifically, add the declaration
+  <tt>EXTERN long getSoftDataLimit();</tt> to <tt>util.h</tt> and add
+  <tt>datalimit.c</tt> to the list of source files (PSRC) in <tt>Makefile</tt>.
+</li>
+<li>In <tt>SISDIR/sis</tt> remove the link from <tt>bdd</tt> to <tt>    bdd_cmu</tt> or <tt>bdd_ucb</tt> (that is, <tt>rm bdd</tt>) and make <tt>    bdd</tt> a symbolic link to <tt>cudd</tt>.  (That is: <tt>ln -s cudd
+    bdd</tt>.)
+</li>
+<li>Still in <tt>SISDIR/sis</tt>, edit <tt>Makefile</tt>, <tt>    Makefile.oct</tt>, and <tt>Makefile.nooct</tt>. In all three files add
+  mtr to the list of directories to be made (DIRS).
+</li>
+<li>In <tt>SISDIR/sis/include</tt> make <tt>mtr.h</tt> a symbolic link to
+  <tt>../mtr/mtr.h</tt>.
+</li>
+<li>In <tt>SISDIR/sis/doc</tt> make <tt>cudd.doc</tt> a symbolic link to
+  <tt>../cudd/cudd.doc</tt> and <tt>mtr.doc</tt> a symbolic link to <tt>    ../mtr/mtr.doc</tt>. (That is: <tt>ln -s ../cudd/cudd.doc .; ln -s
+    ../mtr/mtr.doc .</tt>.)
+</li>
+<li>From <tt>SISDIR</tt> do <tt>make clean</tt> followed by <tt>make -i</tt>.
+  This should create a working copy of SIS that uses the CUDD package.
+</li>
+</ol>
+
+<p>
+The replacement for the <tt>st</tt> library is because the version
+shipped with the CUDD package tests for out-of-memory conditions.
+Notice that the version of the <tt>st</tt> library to be used for
+replacement is not the one used for the normal build, because the
+latter has been modified for C++ compatibility. The above installation
+procedure has been tested on SIS 1.3. SIS can be obtained via
+anonymous FTP<a name="742"></a> from <a name="tex2html99" href="ftp://ic.eecs.berkeley.edu/"><tt>    ic.eecs.berkeley.edu</tt></a>.  To build SIS
+1.3, you need <tt>sis-1.2.tar.Z</tt> and <tt>sis-1.2.patch1.Z</tt>. When
+compiling on a DEC Alpha<a name="747"></a>, you should add the <tt>  -ieee_with_no_inexact</tt> flag. (See
+Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#sec:predef-const">3.5.2</a>.) Refer to the <tt>Makefile</tt> in the
+top level directory of the distribution for how to compile with 32-bit
+pointers.
+
+</p><p>
+
+</p><h2><a name="SECTION000318000000000000000"></a>
+<a name="sec:dump"></a>
+<br>
+Writing Decision Diagrams to a File
+</h2>
+
+<p>
+The CUDD package provides several functions to write decision diagrams
+to a file. <a name="tex2html101" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_DumpBlif"><em>Cudd_DumpBlif</em></a><a name="1597"></a> writes a
+file in <em>blif</em> format.  It is restricted to BDDs. The diagrams
+are written as a network of multiplexers, one multiplexer for each
+internal node of the BDD.
+
+</p><p>
+<a name="tex2html102" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_DumpDot"><em>Cudd_DumpDot</em></a><a name="1599"></a> produces input suitable to
+the graph-drawing<a name="760"></a> program
+<a name="tex2html103" href="http://www.research.att.com/sw/tools/graphviz"><em>dot</em></a>
+written by
+Eleftherios Koutsofios and Stephen C. North. An example of drawing
+produced by dot from the output of <a name="tex2html104" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_DumpDot"><em>Cudd_DumpDot</em></a>
+is shown in
+Figure&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node3.html#fi:phase">1</a>. It is restricted to BDDs and ADDs.
+
+</p><p></p>
+<div align="CENTER"><a name="fi:phase"></a><a name="1339"></a>
+<table>
+<caption align="BOTTOM"><strong>Figure 1:</strong>
+A BDD representing a phase constraint for the optimization of
+  fixed-polarity Reed-Muller forms. The label of each node is the
+  unique part of the node address. All nodes on the same level
+  correspond to the same variable, whose name is shown at the left of
+  the diagram. Dotted lines indicate complement<a name="768"></a>
+  arcs. Dashed lines indicate regular<a name="769"></a> ``else"
+  arcs.</caption>
+<tbody><tr><td><img width="429" height="701" border="0" src="./User&#39;s Manual_files/img22.png" alt="\begin{figure}\centerline{\epsfig{file=phase.ps,height=15.5cm}}\end{figure}"></td></tr>
+</tbody></table>
+</div><p></p>
+
+<a name="tex2html105" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_zddDumpDot"><em>Cudd_zddDumpDot</em></a><a name="1601"></a> is the analog of <a name="tex2html106" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_DumpDot"><em>  Cudd_DumpDot</em></a>
+for ZDDs.
+
+<p>
+<a name="tex2html107" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddExtDet.html#Cudd_DumpDaVinci"><em>Cudd_DumpDaVinci</em></a><a name="1603"></a> produces input suitable to
+the graph-drawing<a name="780"></a> program
+<a name="tex2html108" href="ftp://ftp.uni-bremen.de/pub/graphics/daVinci"><em>    daVinci</em></a>
+developed
+at the University of Bremen. It is  restricted to BDDs and ADDs.
+
+</p><p>
+Functions are also available to produce the input format of <em>  DDcal</em> (see Section&nbsp;<a href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node2.html#sec:getFriends">2.2</a>) and factored forms.
+
+</p><p>
+
+</p><h2><a name="SECTION000319000000000000000"></a>
+<a name="sec:save-restore"></a>
+<br>
+Saving and Restoring BDDs
+</h2>
+
+<p>
+The <a name="tex2html109" href="ftp://ftp.polito.it/pub/research/dddmp/"><em>dddmp</em></a>
+library<a name="789"></a> by Gianpiero Cabodi and
+Stefano Quer allows a CUDD application to save BDDs to disk in compact
+form for later retrieval. See the library's own documentation for the
+details.
+
+</p><p>
+</p><hr>
+<!--Navigation Panel-->
+<a name="tex2html272" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node4.html">
+<img width="37" height="24" align="BOTTOM" border="0" alt="next" src="./User&#39;s Manual_files/next.png"></a> 
+<a name="tex2html268" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddIntro.html">
+<img width="26" height="24" align="BOTTOM" border="0" alt="up" src="./User&#39;s Manual_files/up.png"></a> 
+<a name="tex2html262" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node2.html">
+<img width="63" height="24" align="BOTTOM" border="0" alt="previous" src="./User&#39;s Manual_files/prev.png"></a>  
+<a name="tex2html270" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node8.html">
+<img width="43" height="24" align="BOTTOM" border="0" alt="index" src="./User&#39;s Manual_files/index.png"></a> 
+<br>
+<b> Next:</b> <a name="tex2html273" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node4.html">Programmer's Manual</a>
+<b> Up:</b> <a name="tex2html269" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/cuddIntro.html">CUDD: CU Decision Diagram</a>
+<b> Previous:</b> <a name="tex2html263" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node2.html">How to Get CUDD</a>
+ &nbsp; <b>  <a name="tex2html271" href="https://web.mit.edu/sage/export/tmp/y/usr/share/doc/polybori/cudd/node8.html">Index</a></b> 
+<!--End of Navigation Panel-->
+<address>
+Fabio Somenzi
+2005-05-17
+</address>
+
+
+</body></html>

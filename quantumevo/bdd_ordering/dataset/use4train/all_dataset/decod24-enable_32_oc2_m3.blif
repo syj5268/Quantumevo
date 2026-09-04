@@ -1,0 +1,12 @@
+.model decod24-enable_32_oc2_m3
+.inputs a b E
+.outputs e0 e1 e2 e3
+.names a b E e0
+001 0
+.names a b E e1
+011 1
+.names a b E e2
+101 0
+.names a b E e3
+111 1
+.end
